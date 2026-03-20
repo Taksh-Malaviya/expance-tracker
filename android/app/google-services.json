@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "484263265525",
+    "project_id": "expense-tracker-ea460",
+    "storage_bucket": "expense-tracker-ea460.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484263265525:android:26e1ce17f85e21a118b1bc",
+        "android_client_info": {
+          "package_name": "com.dahrmik.expense_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkW_OM2SEh2uE_16uNhK_dSzY2r6z_pgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
